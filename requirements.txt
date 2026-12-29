@@ -78,7 +78,7 @@ supervisor==3.2.1
 traitlets==4.0.0
 uritemplate==0.6
 urllib3==1.10.2
-virtualenv==13.1.2
+virtualenv==21.14.13
 webapp2==2.5.2
 WebOb==0.9
 Werkzeug==0.10.1
