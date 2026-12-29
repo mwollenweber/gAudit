@@ -31,7 +31,7 @@ gnureadline==6.3.3
 google-api-python-client==1.4.1
 google-apitools==0.4.11
 gunicorn==19.3.0
-httplib2==0.9.1
+httplib2==0.32.0
 idna==2.0
 ipaddr==2.1.11
 ipaddress==1.0.13
