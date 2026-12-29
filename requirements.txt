@@ -57,7 +57,7 @@ pickleshare==0.5
 protorpc==0.10.0
 psutil==2.2.1
 ptyprocess==0.5
-pyasn1==0.1.8
+pyasn1==0.6.5
 pyasn1-modules==0.0.7
 pycparser==2.14
 Pygments==2.0.2
