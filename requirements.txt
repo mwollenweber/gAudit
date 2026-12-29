@@ -42,7 +42,7 @@ itsdangerous==0.24
 Jinja2==2.7.3
 kombu==3.0.35
 lxml==3.4.4
-Mako==1.0.1
+Mako==1.4.2
 MarkupSafe==0.23
 meld3==1.0.2
 mercurial==3.3.3
